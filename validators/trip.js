@@ -84,14 +84,12 @@ export const updateTripValidator = [
         .escape(),
     body("startDate")
         .optional()
-        .isDate()
-        .withMessage("Start date must be a date")
+        .toDate()
         .trim()
         .escape(),
     body("endDate")
         .optional()
-        .isDate()
-        .withMessage("Start date must be a date")
+        .toDate()
         .trim()
         .escape()
         .custom((value, {req})=>{
