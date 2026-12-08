@@ -1,4 +1,4 @@
-import { body } from "express-validator.js";
+import { body } from "express-validator";
 import { validate } from "./validate.js";
 
 export const createBaggageValidator = [

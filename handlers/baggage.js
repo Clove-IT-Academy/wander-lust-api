@@ -2,7 +2,7 @@ import { Router } from "express";
 import { createBaggageValidator, updateBaggageValidator } from "../validators/baggage.js";
 import { create, findOne, index, remove, update } from "../services/baggage.js";
 
-const router = Router();
+const router = Router({ mergeParams: true });
 
 router.post("/", createBaggageValidator, async (req, res, next) => {
   try {
